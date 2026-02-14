@@ -1,7 +1,7 @@
 # House-Price-Prediction
 This project focuses on predicting house prices using a comprehensive machine learning pipeline. The goal is to accurately estimate house sale prices based on various features of residential properties.
 
-#Key Steps Involved:
+# Key Steps Involved:
 Data Loading and Initial Exploration: Loading and understanding the structure of the training and test datasets.
 
 Data Preprocessing: Handling missing values through imputation strategies (e.g., 'None' for categorical, median/zero for numerical) and preparing categorical features using one-hot encoding.
@@ -26,6 +26,6 @@ Decision Tree Regressor
 Gradient Boosting Regressor
 RandomForestRegressor
 
-#Conclusion:
+# Conclusion:
 The project successfully built and evaluated several regression models, with the Gradient Boosting Regressor demonstrating the best performance. The pipeline involved thorough data preprocessing, feature engineering, and rigorous cross-validation, culminating in the generation of accurate price predictions.
 
